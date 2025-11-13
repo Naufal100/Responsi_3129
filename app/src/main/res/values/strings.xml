@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MyNotes</string>
+    <string name="home">Home</string>
+    <string name="about">About</string>
+    <string name="add_note">Tambah Catatan</string>
+    <string name="detail_note">Detail Catatan</string>
+    <string name="title_hint">Judul Catatan</string>
+    <string name="content_hint">Isi Catatan</string>
+    <string name="priority">Prioritas</string>
+    <string name="priority_high">Penting</string>
+    <string name="priority_normal">Normal</string>
+    <string name="priority_low">Rendah</string>
+    <string name="save">Simpan</string>
+    <string name="student_name">Nama: Muhammad Naufal Alfattah</string>
+    <string name="student_nim">NIM: 24.12.3129</string>
+    <string name="about_me">About Me</string>
+</resources>
